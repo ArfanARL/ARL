@@ -695,6 +695,14 @@
      "label": "years across enterprise IT and AI"
     },
     {
+     "value": "2,000+",
+     "label": "sites — provincial HMIS (reported)"
+    },
+    {
+     "value": "25,000+",
+     "label": "users — provincial HMIS (reported)"
+    },
+    {
      "value": "3,000+",
      "label": "users supported by services he administered"
     },
@@ -716,12 +724,20 @@
     "Responsible AI governance"
    ],
    "credentials": [
-    "Bachelor of Software Engineering — GC University, Faisalabad (2005–2009)",
+    "Bachelor of Software Engineering",
     "Google Project Management certificate",
     "Microsoft Azure Fundamentals (AZ-900); 38 Microsoft Learn certified badges",
     "Anthropic AI Fluency: Framework Foundations; Claude Code 101; Claude Code in Action"
    ],
    "work": [
+    {
+     "label": "Provincial HMIS",
+     "href": "/projects/provincial-hmis"
+    },
+    {
+     "label": "EMR and CCT Integration",
+     "href": "/projects/emr-cct-integration"
+    },
     {
      "label": "OneVerse AIOS",
      "href": "/projects/oneverse-aios"
