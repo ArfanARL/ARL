@@ -687,7 +687,7 @@
    "bio": [
     "Mr. Muhammad Arfan leads operations and research at Agentic Research Labs. A software-engineering graduate with 17 years of experience, he combines enterprise-scale IT operations — application infrastructure, cybersecurity and service continuity for thousands of users — with hands-on AI engineering.",
     "He designs AI-enabled applications and enterprise integrations: LLM integration, retrieval-augmented generation, agent orchestration with human-in-the-loop controls, and automated evaluation and verification. He applies software-engineering discipline — input and output validation, regression testing, access control and documentation — so that AI systems are maintainable, secure and trustworthy in production.",
-    "As Co-Owner and Director, Operations & AI Research, he connects applied research and technical design with operational planning, delivery coordination and institutional requirements. His research at Agentic Research Labs addresses responsible AI governance and measurable ethical competence, and the evaluation of AI-enabled health information systems."
+    "As Co-Owner and Director, Operations & AI Research, he connects applied research and technical design with operational planning, delivery coordination and institutional requirements. His research at Agentic Research Labs addresses responsible AI governance and measurable ethical competence, and the evaluation of AI-enabled health information systems. With Mr. Abid Ghaffar he has co-authored manuscripts on an AI-enabled provincial health information system and on gaps in the use of AI in United States healthcare."
    ],
    "highlights": [
     {
@@ -765,11 +765,63 @@
     {
      "label": "Research: AI-enabled HMIS",
      "href": "/research/ai-enabled-hmis"
+    },
+    {
+     "label": "Research: AI in US healthcare — gap analysis",
+     "href": "/research/ai-us-healthcare-gap-analysis"
     }
    ]
   },
   "isPublished": true,
   "sortOrder": 10
+ },
+ {
+  "type": "research",
+  "slug": "ai-us-healthcare-gap-analysis",
+  "title": "AI in US Healthcare: A Gap Analysis and the Prospective Impact of an AI-Enabled Health Information Platform",
+  "data": {
+   "slug": "ai-us-healthcare-gap-analysis",
+   "title": "AI in US Healthcare: A Gap Analysis and the Prospective Impact of an AI-Enabled Health Information Platform",
+   "kind": "Policy and practice review · manuscript",
+   "status": "Manuscript — not yet peer-reviewed or published",
+   "authors": "Muhammad Arfan and Abid Ghaffar",
+   "affiliation": "Agentic Research Labs (Pvt) Ltd, Lahore, Pakistan",
+   "theme": "AI-enabled healthcare information systems",
+   "summary": "A narrative review and gap analysis of AI in United States healthcare, with scenarios to 2030 and an assessment of what a provincial health information platform developed in Pakistan could contribute.",
+   "keywords": [
+    "artificial intelligence",
+    "health information systems",
+    "gap analysis",
+    "United States",
+    "smartphone access",
+    "older adults",
+    "health equity"
+   ],
+   "body": [
+    {
+     "heading": "Objective",
+     "text": "To examine healthcare need, government strategies, gaps in the use of AI in United States healthcare, community willingness, smartphone access and conventional compared with AI-enabled systems, and to assess what the platform could contribute."
+    },
+    {
+     "heading": "Method",
+     "text": "A narrative review (not a systematic review), with gap analysis, trend modelling and scenarios, a stepwise comparison, and a readiness assessment based on developer documentation that has not been independently verified."
+    },
+    {
+     "heading": "Findings",
+     "text": "Predictive AI was used by 71% of US non-federal acute care hospitals in 2024, but by 50% of critical access hospitals against 80% of others. Annual listings of AI-enabled medical devices reached 335 in 2025, and a linear scenario gives about 450 in 2030.\n\nTen gaps were identified, concerning chiefly evidence of benefit, local validation, transparency, resources, equity and privacy. Smartphone ownership was 91% among US adults but 79% at 65 and over, the age group least likely to use AI chatbots for health."
+    },
+    {
+     "heading": "Conclusions",
+     "text": "Services offered by smartphone should come with, not replace, accessible alternatives. The platform’s possible contribution in the United States is narrow and depends on authorisation, localisation, accessibility and controlled evaluation. Policy should fund the capacity to validate and monitor AI alongside the capacity to acquire it."
+    },
+    {
+     "heading": "Limits and disclosure",
+     "text": "The platform is not deployed or certified in the United States, has no clearance from the Food and Drug Administration and has no published performance data; no measured benefit is claimed. The authors are affiliated with its developer. Generative AI (Claude, Anthropic) assisted with literature searching, drafting and analysis code; the authors are responsible for the content."
+    }
+   ]
+  },
+  "isPublished": true,
+  "sortOrder": -1
  },
  {
   "type": "research",

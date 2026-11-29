@@ -31,6 +31,11 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://arls.dev/gallery</loc>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://arls.dev/leadership</loc>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
@@ -122,6 +127,11 @@
 </url>
 <url>
 <loc>https://arls.dev/projects/government-enterprise-systems</loc>
+<changefreq>yearly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://arls.dev/research/ai-us-healthcare-gap-analysis</loc>
 <changefreq>yearly</changefreq>
 <priority>0.6</priority>
 </url>
